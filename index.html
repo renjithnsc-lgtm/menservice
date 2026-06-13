@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MenService | Elite Gentleman Companion Service</title>
+  <meta name="description" content="An exclusive, ultra-private and secure elite gentleman companion service crafted for discerning ladies. Experience luxury, sophistication, and absolute discretion." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">MS</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">MenService</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#privacy" class="nav-link">Privacy</a></li>
+        <li><a href="#enquiry" class="nav-link nav-cta">Enquire Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero_gentleman.png" alt="Elite Gentleman" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Exclusively For Ladies
+      </div>
+      <h1 class="hero-title">
+        Where Elegance<br />
+        <em>Meets Discretion</em>
+      </h1>
+      <p class="hero-subtitle">
+        An ultra-exclusive gentleman companion service built on trust, sophistication, and uncompromising privacy — crafted for the discerning woman.
+      </p>
+      <div class="hero-actions">
+        <a href="#enquiry" class="btn btn-primary">
+          <span>Request a Companion</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Private</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">Elite</span>
+          <span class="stat-label">Gentlemen</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">Available</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-frame">
+            <img src="images/premium_companion.png" alt="Premium Companion Experience" class="about-img" />
+            <div class="about-img-overlay"></div>
+          </div>
+          <div class="about-accent-card">
+            <span class="accent-icon">♛</span>
+            <p>Redefining companionship for the modern woman</p>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">Who We Are</div>
+          <h2 class="section-title">A New Standard of <em>Elite Companionship</em></h2>
+          <p class="about-text">
+            MenService is a premium, invitation-only gentleman companion agency founded on the principles of absolute discretion, luxury, and genuine connection. We serve discerning ladies who value sophistication, quality, and total privacy.
+          </p>
+          <p class="about-text">
+            Our gentlemen are accomplished, well-traveled, and impeccably groomed — selected not just for their appearance, but for their intellect, charm, and emotional intelligence.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">🛡️</div>
+              <div>
+                <h4>Military-Grade Privacy</h4>
+                <p>Your identity and correspondence are encrypted and never shared.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">👑</div>
+              <div>
+                <h4>Curated Elite Profiles</h4>
+                <p>Every gentleman undergoes rigorous vetting and background screening.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">💎</div>
+              <div>
+                <h4>Bespoke Experiences</h4>
+                <p>Every engagement is tailored to your preferences, pace, and needs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our <em>Premium Services</em></h2>
+        <p class="section-desc">Tailored experiences designed around your comfort, privacy, and pleasure.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-delay="0">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🥂</span>
+          </div>
+          <h3>Social Companionship</h3>
+          <p>Attend galas, dinners, events, and social gatherings with a charming, articulate companion at your side.</p>
+          <div class="service-tag">Most Popular</div>
+        </div>
+        <div class="service-card" data-delay="100">
+          <div class="service-icon-wrap">
+            <span class="service-icon">✈️</span>
+          </div>
+          <h3>Travel Companion</h3>
+          <p>Explore the world's finest destinations with an experienced travel companion who handles everything for you.</p>
+        </div>
+        <div class="service-card" data-delay="200">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🕯️</span>
+          </div>
+          <h3>Private Dining</h3>
+          <p>Exclusive one-on-one intimate dining experiences at top-tier restaurants or private chef arrangements.</p>
+        </div>
+        <div class="service-card" data-delay="300">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🎭</span>
+          </div>
+          <h3>Cultural Experiences</h3>
+          <p>Opera, theatre, art galleries, and exclusive cultural events with a knowledgeable and refined companion.</p>
+        </div>
+        <div class="service-card" data-delay="400">
+          <div class="service-icon-wrap">
+            <span class="service-icon">💆</span>
+          </div>
+          <h3>Wellness Retreats</h3>
+          <p>Luxury spa weekends and wellness getaways with a caring, attentive companion to share the experience.</p>
+        </div>
+        <div class="service-card featured" data-delay="500">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🌹</span>
+          </div>
+          <h3>Bespoke Arrangements</h3>
+          <p>Completely customized engagements built around your unique desires, timeline, and specifications.</p>
+          <div class="service-tag premium">Premium</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY SECTION -->
+  <section class="privacy-section" id="privacy">
+    <div class="privacy-bg">
+      <img src="images/security_privacy.png" alt="Security Shield" class="privacy-bg-img" />
+      <div class="privacy-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="privacy-content">
+        <div class="section-tag light">Your Safety. Our Priority.</div>
+        <h2 class="section-title light">Extreme Privacy &<br /><em>Security Guaranteed</em></h2>
+        <div class="privacy-pillars">
+          <div class="pillar">
+            <div class="pillar-number">01</div>
+            <h4>End-to-End Encryption</h4>
+            <p>All communications and data are encrypted using AES-256 military-grade protocols. Nothing is ever stored on unsecured servers.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-number">02</div>
+            <h4>Zero Identity Disclosure</h4>
+            <p>Your personal details are never shared with companions or third parties. You remain completely anonymous throughout the process.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-number">03</div>
+            <h4>Strict NDAs</h4>
+            <p>Every companion signs iron-clad Non-Disclosure Agreements protecting every aspect of your engagement, indefinitely.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-number">04</div>
+            <h4>Secure Payments</h4>
+            <p>Discreet billing with no identifying descriptors. Multiple anonymous payment methods accepted to ensure complete financial privacy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LUXURY EXPERIENCE SECTION -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience-grid">
+        <div class="exp-content">
+          <div class="section-tag">The MenService Difference</div>
+          <h2 class="section-title">An Experience<br /><em>Beyond Compare</em></h2>
+          <p>From the moment you reach out to us, you step into a world of effortless luxury. Our dedicated concierge team personally curates each experience with exceptional care and attention to detail.</p>
+          <div class="exp-steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div class="step-info">
+                <h4>Secure Enquiry</h4>
+                <p>Submit your private enquiry through our encrypted form.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div class="step-info">
+                <h4>Personal Consultation</h4>
+                <p>Our concierge contacts you via your preferred secure channel.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div class="step-info">
+                <h4>Companion Matching</h4>
+                <p>We match you with the perfect gentleman based on your preferences.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">4</div>
+              <div class="step-info">
+                <h4>Unforgettable Experience</h4>
+                <p>Enjoy a seamless, luxurious, and completely private engagement.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="exp-image-wrap">
+          <img src="images/luxury_experience.png" alt="Luxury Experience" class="exp-img" />
+          <div class="exp-quote">
+            <span class="quote-mark">"</span>
+            <p>Every detail, every moment — curated for you alone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY SECTION -->
+  <section class="enquiry" id="enquiry">
+    <div class="enquiry-glow"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Begin Your <em>Private Enquiry</em></h2>
+        <p class="section-desc">All enquiries are treated with the highest level of confidentiality. We respond within 24 hours via your preferred contact method.</p>
+      </div>
+      <div class="enquiry-wrapper">
+        <div class="enquiry-info">
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <div>
+              <h4>Secure Email</h4>
+              <a href="mailto:menservice.com@gmail.com">menservice.com@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🔒</div>
+            <div>
+              <h4>Privacy Promise</h4>
+              <p>Your enquiry is encrypted and completely confidential.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">⏱️</div>
+            <div>
+              <h4>Response Time</h4>
+              <p>We respond to all enquiries within 24 hours.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌍</div>
+            <div>
+              <h4>Service Area</h4>
+              <p>Available worldwide. We come to you, anywhere.</p>
+            </div>
+          </div>
+          <div class="privacy-note">
+            <span>🛡️</span>
+            <p>Your personal information is <strong>never stored</strong>, shared, or disclosed. This form uses end-to-end encryption for your protection.</p>
+          </div>
+        </div>
+
+        <!-- ENQUIRY FORM -->
+        <form class="enquiry-form" id="enquiryForm" action="https://formsubmit.co/menservice.com@gmail.com" method="POST">
+          <!-- FormSubmit hidden fields -->
+          <input type="hidden" name="_subject" value="New Private Enquiry - MenService" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="thank-you.html" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name <span class="req">*</span></label>
+              <input type="text" id="firstName" name="First Name" placeholder="Your first name" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="Last Name" placeholder="(optional)" autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="Email" placeholder="your@email.com" required autocomplete="off" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">WhatsApp / Phone (Optional)</label>
+            <input type="tel" id="phone" name="Phone/WhatsApp" placeholder="+1 (optional)" autocomplete="off" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="serviceType">Service Type <span class="req">*</span></label>
+              <select id="serviceType" name="Service Type" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="Social Companionship">Social Companionship</option>
+                <option value="Travel Companion">Travel Companion</option>
+                <option value="Private Dining">Private Dining</option>
+                <option value="Cultural Experience">Cultural Experience</option>
+                <option value="Wellness Retreat">Wellness Retreat</option>
+                <option value="Bespoke Arrangement">Bespoke Arrangement</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="duration">Preferred Duration</label>
+              <select id="duration" name="Duration">
+                <option value="" disabled selected>Select duration</option>
+                <option value="A few hours">A few hours</option>
+                <option value="Half day">Half day</option>
+                <option value="Full day">Full day</option>
+                <option value="Weekend">Weekend</option>
+                <option value="Week+">Week or longer</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="location">Preferred Location / City</label>
+            <input type="text" id="location" name="Location" placeholder="City or Country" autocomplete="off" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message / Special Requests <span class="req">*</span></label>
+            <textarea id="message" name="Message" rows="5" placeholder="Tell us about your preferences, desired experience, or any specific requirements..." required></textarea>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="privacyConsent" name="Privacy Consent" value="Agreed" required />
+              <span class="checkbox-custom"></span>
+              <span>I understand this enquiry is completely confidential and agree to the <a href="#privacy">Privacy Policy</a></span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Private Enquiry</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+
+          <p class="form-disclaimer">
+            🔒 Encrypted & Confidential — We never share your information with anyone.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">MenService</span>
+          <p>Ultra-exclusive gentleman companion service. Serving discerning ladies worldwide with absolute discretion.</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#enquiry">Enquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Social Companionship</a></li>
+            <li><a href="#services">Travel Companion</a></li>
+            <li><a href="#services">Private Dining</a></li>
+            <li><a href="#services">Bespoke Arrangements</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h5>Contact</h5>
+          <a href="mailto:menservice.com@gmail.com" class="footer-email">menservice.com@gmail.com</a>
+          <p class="footer-note">Available 24/7 for discreet enquiries worldwide.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MenService. All rights reserved. | For Ladies Only | Strictly Confidential</p>
+        <div class="footer-badges">
+          <span>🔒 SSL Secured</span>
+          <span>🛡️ Privacy First</span>
+          <span>♛ Elite Service</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- THANK YOU MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon">✓</div>
+      <h3>Enquiry Received!</h3>
+      <p>Thank you for your private enquiry. Our concierge will contact you within 24 hours via your preferred channel.</p>
+      <p class="modal-note">🔒 Your information is completely secure and confidential.</p>
+      <button class="btn btn-primary" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
